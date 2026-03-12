@@ -1,0 +1,1 @@
+The command git push -u origin main is essentially the "launch" button that sends your local code to a remote server (like GitHub or GitLab) for the first time.
