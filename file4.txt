@@ -1,0 +1,6 @@
+The "One-Time" Rule
+You typically only need to use the -u flag the very first time you push a new branch.
+
+First time: git push -u origin main
+
+Every time after that: Just git push

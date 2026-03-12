@@ -1,0 +1,10 @@
+1. The Command Breakdown
+git push: The core command that "pushes" (uploads) your local commits to a remote repository.
+
+-u: Short for --set-upstream. This is a "set it and forget it" flag. It links your local main branch to the remote main branch.
+
+Why this matters: After you run this once with -u, you can just type git push or git pull in the future, and Git will automatically know exactly which remote branch to talk to.
+
+origin: This is the "nickname" for your remote repository's URL. It tells Git where to send the code.
+
+main: This is the specific branch on your computer that you want to upload.

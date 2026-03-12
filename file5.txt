@@ -1,0 +1,10 @@
+Common Troubleshooting
+If this command fails (like the "src refspec" error you saw earlier), it is usually for one of these reasons:
+
+No Commits: You haven't run git commit yet. Git can't push an empty branch.
+
+Branch Mismatch: Your local branch might be named master while you are trying to push to main.
+
+Authentication: You haven't logged into your GitHub/GitLab account in your terminal yet.
+
+Since you are working on your repository, would you like me to show you how to generate an SSH key so you don't have to type your password every time you push code?

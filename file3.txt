@@ -1,0 +1,10 @@
+What Happens Behind the Scenes?
+When you run this command, Git performs a series of handshakes:
+
+It contacts the server at the URL labeled origin.
+
+It checks if you have the right permissions to upload.
+
+It bundles up all the new "commits" (saved changes) you’ve made locally.
+
+It uploads those bundles and updates the main branch on the server to match yours.
